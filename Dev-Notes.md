@@ -1,10 +1,10 @@
 Startup Commands:
-`Start only database | docker compose up db -d`
+Start only database | `docker compose up db -d`
 
-`Run Spring Boot | From IDE or cd backend && ./gradlew bootRun`
+Run Spring Boot | `cd backend && ./gradlew bootRun`
 
-`Run Vue (hot reload) | cd frontend && npm run dev`
+Run Vue (hot reload) | `cd frontend && npm run dev`
 
-`Open frontend | http://localhost:5173`
+Open frontend | http://localhost:5173
 
-`Full production-like test | docker compose up --build`
+Full production-like test | `docker compose up --build`
